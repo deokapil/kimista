@@ -1,0 +1,165 @@
+[
+  {
+    "id": 1,
+    "name": "Danban",
+    "slug": "danban",
+    "price": null,
+    "shortDescription": "A long-contact anti-seborrheic lotion.",
+    "description": "Danban is a long-contact anti-seborrheic lotion. It is powered by Climabazole, Octopirox, ZPTO and Salicylic Acid.",
+    "properties": [
+      "Long-contact anti-seborrheic lotion",
+      "Powered by Climabazole, Octopirox, ZPTO, Salicylic Acid"
+    ],
+    "recommendedUsage": "",
+    "disclaimer": "",
+    "images": ["/products/danban.png"],
+    "buyLinks": [],
+    "category": "Scalp care"
+  },
+  {
+    "id": 2,
+    "name": "Kafinia",
+    "slug": "kafinia",
+    "price": null,
+    "shortDescription": "The gentle hair cleanser.",
+    "description": "Kafinia is a gentle hair cleanser. It comes with Caffeine, Niacinamide and Allium Cepa Extract.",
+    "properties": [
+      "Gentle hair cleanser",
+      "Contains Caffeine, Niacinamide, Allium Cepa Extract"
+    ],
+    "recommendedUsage": "",
+    "disclaimer": "",
+    "images": ["/products/kafinia.png", "/products/kafinia-2.png"],
+    "buyLinks": [],
+    "category": "Hair care"
+  },
+  {
+    "id": 3,
+    "name": "Gluceo",
+    "slug": "gluceo",
+    "price": null,
+    "shortDescription": "For Radiant Glow & Healthy Skin.",
+    "description": "Gluceo is made for radiant glow and healthy skin. It is powered by Glutathione, Vitamin C and N Acetyl Cysteine.",
+    "properties": [
+      "Supports radiant glow and healthy skin",
+      "Powered by Glutathione, Vitamin C, N Acetyl Cysteine"
+    ],
+    "recommendedUsage": "",
+    "disclaimer": "",
+    "images": ["/products/gluceo.png"],
+    "buyLinks": [],
+    "category": "Skin brightening"
+  },
+  {
+    "id": 4,
+    "name": "Kalonia",
+    "slug": "kalonia",
+    "price": null,
+    "shortDescription": "A hydroquinone-free and steroid-free formulation that reduces hyperpigmentation.",
+    "description": "Kalonia is a hydroquinone-free and steroid-free formulation that reduces hyperpigmentation. Powered with Azeloglicina, it also addresses inflammation and blocks UV radiation (40 SPF).",
+    "properties": [
+      "Hydroquinone-free and steroid-free",
+      "Reduces hyperpigmentation",
+      "Powered with Azeloglicina",
+      "Addresses inflammation",
+      "Blocks UV radiation (40 SPF)"
+    ],
+    "recommendedUsage": "",
+    "disclaimer": "",
+    "images": ["/products/KALONIA_product_cropped.png"],
+    "buyLinks": [],
+    "category": "Pigmentation"
+  },
+  {
+    "id": 5,
+    "name": "PimMoist",
+    "slug": "pimmoist",
+    "price": null,
+    "shortDescription": "An oil-free, non-comedogenic moisturiser.",
+    "description": "PimMoist is an oil-free, non-comedogenic moisturiser. It regulates sebum production and hydrates the skin while providing sun protection with 30 SPF.",
+    "properties": [
+      "Oil-free and non-comedogenic",
+      "Regulates sebum production",
+      "Hydrates the skin",
+      "Sun protection with 30 SPF"
+    ],
+    "recommendedUsage": "",
+    "disclaimer": "",
+    "images": ["/products/PimMoist_product_cropped.png"],
+    "buyLinks": [],
+    "category": "Moisturisers"
+  },
+  {
+    "id": 6,
+    "name": "PoreClenz",
+    "slug": "poreclenz",
+    "price": null,
+    "shortDescription": "An anti-acne face wash.",
+    "description": "PoreClenz is an anti-acne face wash. It is a mild, yet effective face cleanser with a pH of 5.5, ideal for all skin types and all seasons.",
+    "properties": [
+      "Anti-acne face wash",
+      "Mild, yet effective face cleanser",
+      "pH of 5.5",
+      "Ideal for all skin types and all seasons"
+    ],
+    "recommendedUsage": "",
+    "disclaimer": "",
+    "images": ["/products/proclenz.png"],
+    "buyLinks": [],
+    "category": "Acne care"
+  },
+  {
+    "id": 7,
+    "name": "Doxce-LB",
+    "slug": "doxce-lb",
+    "price": null,
+    "shortDescription": "The antibiotic for clean skin and healthy gut.",
+    "description": "Doxce-LB is the antibiotic for clean skin and healthy gut. It contains Doxycycline and Lactobacillus.",
+    "properties": [
+      "Antibiotic for clean skin and healthy gut",
+      "Contains Doxycycline and Lactobacillus"
+    ],
+    "recommendedUsage": "",
+    "disclaimer": "",
+    "images": ["/products/doxce.png"],
+    "buyLinks": [],
+    "category": "Antibiotics"
+  },
+  {
+    "id": 8,
+    "name": "Revonide",
+    "slug": "revonide",
+    "price": null,
+    "shortDescription": "The safest atopic steroid.",
+    "description": "Revonide is the safest atopic steroid. It is safe for children as young as three months and safe for facial application, with no HPA axis suppression and no growth retardation.",
+    "properties": [
+      "Safe for children as young as three months",
+      "Safe for facial application",
+      "No HPA axis suppression",
+      "No growth retardation"
+    ],
+    "recommendedUsage": "",
+    "disclaimer": "",
+    "images": ["/products/Revonide.png"],
+    "buyLinks": [],
+    "category": "Topical steroids"
+  },
+  {
+    "id": 9,
+    "name": "Urticare",
+    "slug": "urticare",
+    "price": null,
+    "shortDescription": "The second generation antihistamine.",
+    "description": "Urticare is a second generation antihistamine. It contains Bilastine for treating Urticaria and Pruritus.",
+    "properties": [
+      "Second generation antihistamine",
+      "Contains Bilastine",
+      "For treating Urticaria and Pruritus"
+    ],
+    "recommendedUsage": "",
+    "disclaimer": "",
+    "images": ["/products/Bilastine.png"],
+    "buyLinks": [],
+    "category": "Anti-allergic"
+  }
+]

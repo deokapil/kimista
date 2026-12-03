@@ -1,0 +1,111 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* ------------------------------------------------------------------
+   KIMISTA COLOUR SYSTEM
+   Sampled from the logo:
+     navy   #063A76  hands + cross (primary)
+     ink    #0A2060  company wordmark
+     teal   #029592  arc + cross cap (secondary)
+     red    #C00A1A  "Revive…Replenish" tagline (accent, use sparingly)
+   ------------------------------------------------------------------ */
+@theme {
+  --color-navy-50:  #EEF4FB;
+  --color-navy-100: #D9E6F5;
+  --color-navy-200: #B3CCEA;
+  --color-navy-300: #7FA6D4;
+  --color-navy-400: #4A7DB8;
+  --color-navy-500: #1F5A9C;
+  --color-navy-600: #0B4585;
+  --color-navy-700: #063A76; /* brand */
+  --color-navy-800: #052C5A;
+  --color-navy-900: #041E45;
+  --color-navy-950: #021430;
+
+  --color-teal-50:  #E8F7F6;
+  --color-teal-100: #C8ECEA;
+  --color-teal-200: #94DAD6;
+  --color-teal-300: #5CC4BE;
+  --color-teal-400: #2BAAA5;
+  --color-teal-500: #029592; /* brand */
+  --color-teal-600: #017B79;
+  --color-teal-700: #016260;
+  --color-teal-800: #014B4A;
+  --color-teal-900: #013736;
+
+  --color-crimson-50:  #FDECEE;
+  --color-crimson-100: #FAD1D5;
+  --color-crimson-300: #EE7A85;
+  --color-crimson-500: #C00A1A; /* brand */
+  --color-crimson-600: #A00815;
+  --color-crimson-700: #800610;
+
+  /* Surfaces and text */
+  --color-mist: #F4FAFA;   /* page background, a breath of teal */
+  --color-ink:  #0A2060;   /* wordmark navy, for headings */
+  --color-body: #2A3F5F;   /* body copy */
+
+  /* Skin tones: used only inside illustrations */
+  --color-skin-epidermis: #F7DCCB;
+  --color-skin-dermis:    #EDB9A3;
+  --color-skin-deep:      #E39A82;
+  --color-skin-fat:       #F8E3B8;
+  --color-skin-fat-cell:  #FBEFD0;
+
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* daisyUI theme: primary = navy, secondary = teal, accent = red */
+@plugin "daisyui/theme" {
+  name: "kimista";
+  default: true;
+  prefersdark: false;
+  color-scheme: light;
+
+  --color-base-100: #FFFFFF;
+  --color-base-200: #F4FAFA;
+  --color-base-300: #D9E8EA;
+  --color-base-content: #2A3F5F;
+
+  --color-primary: #063A76;
+  --color-primary-content: #FFFFFF;
+  --color-secondary: #029592;
+  --color-secondary-content: #FFFFFF;
+  --color-accent: #C00A1A;
+  --color-accent-content: #FFFFFF;
+  --color-neutral: #041E45;
+  --color-neutral-content: #EEF4FB;
+
+  --color-info: #1F5A9C;
+  --color-info-content: #FFFFFF;
+  --color-success: #017B79;
+  --color-success-content: #FFFFFF;
+  --color-warning: #E0A100;
+  --color-warning-content: #2B2000;
+  --color-error: #C00A1A;
+  --color-error-content: #FFFFFF;
+
+  --radius-selector: 1rem;
+  --radius-field: 0.5rem;
+  --radius-box: 0.75rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  background: var(--color-mist);
+  color: var(--color-body);
+}
+
+h1, h2, h3 { font-family: var(--font-display); color: var(--color-ink); letter-spacing: -0.02em; }
+
+section[id], footer[id] { scroll-margin-top: 5.5rem; }
+
+:focus-visible { outline: 2px solid var(--color-teal-500); outline-offset: 3px; }
