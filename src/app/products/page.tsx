@@ -11,7 +11,7 @@ export default function ProductsPage() {
       {/* Hero banner */}
       <section className="bg-primary text-primary-content py-16">
         <div className="max-w-7xl mx-auto px-4 lg:px-8 text-center">
-          <h1 className="text-4xl font-bold mb-4">Our Products</h1>
+          <div className="text-4xl font-bold mb-4 text-white">Our Products</div>
           <p className="text-primary-content/80 max-w-xl mx-auto">
             Science-backed healthcare formulations crafted for better outcomes.
           </p>

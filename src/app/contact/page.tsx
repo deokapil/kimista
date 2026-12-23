@@ -18,7 +18,7 @@ export default function ContactPage() {
       {/* Header */}
       <section className="bg-primary text-primary-content py-14">
         <div className="max-w-7xl mx-auto px-4 lg:px-8 text-center">
-          <h1 className="text-4xl font-bold mb-3">Contact Us</h1>
+          <div className="text-4xl font-bold mb-3 text-white">Contact Us</div>
           <p className="text-primary-content/80 max-w-lg mx-auto">
             Have a question or want to place an order? We&apos;re here to help.
           </p>
@@ -70,7 +70,7 @@ export default function ContactPage() {
                     href="mailto:Info@grovathealthcare.com"
                     className="text-secondary hover:underline text-sm"
                   >
-                    info@kimistaprarma.in
+                    kimistapharmaceuticals@gmail.com
                   </a>
                 </div>
               </div>
@@ -83,10 +83,10 @@ export default function ContactPage() {
                 <div>
                   <p className="font-semibold text-primary mb-1">Phone</p>
                   <a
-                    href="tel:+919634227177"
+                    href="tel:+919899487358"
                     className="text-secondary hover:underline text-sm"
                   >
-                    91 9634227177
+                    91 9899487358
                   </a>
                 </div>
               </div>

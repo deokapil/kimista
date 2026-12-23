@@ -11,8 +11,8 @@ export const site = {
     "Ghaziabad",
     "Uttar Pradesh - 201002.",
   ],
-  email: "info@kimistaprarma.in",
-  phone: "+91 9634227177",
+  email: "kimistapharmaceuticals@gmail.com",
+  phone: "+91 9899487358",
 };
 
 export const nav = [
